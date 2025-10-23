@@ -117,7 +117,7 @@ librechat-rag-api:
   enabled: false
   # can be azure, openai, huggingface or huggingfacetei
   embeddingsProvider: openai
-
+  clusterDomain: cluster.local
 
 image:
   repository: danny-avila/librechat
@@ -237,6 +237,8 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+clusterDomain: cluster.local
 
 # Host aliases for custom domain-to-IP mappings (adds entries to /etc/hosts)
 hostAliases: []
