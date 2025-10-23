@@ -278,6 +278,10 @@ mongodb:
    - LibreChat
 #  persistence: 
 #    size: 8Gi
+  image:
+    # to avoid issues with Upcoming changes to the Bitnami Catalog
+    # see. https://github.com/bitnami/charts/blob/main/bitnami/mongodb/README.md#%EF%B8%8F-important-notice-upcoming-changes-to-the-bitnami-catalog
+    repository: bitnamilegacy/mongodb
 
 
 meilisearch:
